@@ -1,0 +1,2 @@
+# scriptgeo
+skrip lokasi
